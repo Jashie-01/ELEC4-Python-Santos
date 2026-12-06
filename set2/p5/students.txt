@@ -1,0 +1,5 @@
+26-LN-001,Nezuko Kamado,BSIT B,93.5
+26-LN-002,Tanjiro Kamado,BSIT B,95.3
+26-LN-003,Zenitsu Agatsuma,BSIT C,89.7
+26-LN-004,Inosuke  Hashihira,BSIT C,89.3
+26-LN-005,Giyu Tomioka,BSIT A,96.2
