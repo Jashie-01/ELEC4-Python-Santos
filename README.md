@@ -84,7 +84,7 @@ For P5, run it from inside the `set2/p5` folder so the program can find `student
 
 ### P7: Student Management System with Classes
 
-![P7 output](set2/p7/screenshots/P7_output.png)
+![P7 output](set2/p7/screenshots/p7_output.png)
 
 ### P8: Inheritance and Polymorphism
 
